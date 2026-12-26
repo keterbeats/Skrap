@@ -16,7 +16,7 @@ The voice is mixed by itself: noise, level, tone, sharp s sounds, compression an
 - **Beat, Voice, Space**: how loud the two are and how much echo the voice gets.
 - **Listen**: how loud all of it is in your ears. Never changes the export.
 - **Voice FX**: what happens to the voice, for leads, doubles and adlibs: balance, compressor, de-esser, width, echo, reverb, cleaning. *Keep as default* makes it the start of every new song.
-- **Master FX**: six slots. Compressor, Limiter, De-esser, Parametric EQ and LUFS Meter are always there. *Find VST3* looks for your plugins, only when you click it. A star keeps a plugin on top of the list. Type to search.
+- **Master FX**: six slots. Compressor, Limiter, De-esser, Parametric EQ and LUFS Meter are always there. *Find VST3* looks for your plugins, only when you click it. Waves plugins appear one by one, like all the others. A star keeps a plugin on top of the list. Type to search.
 - **EQ** on the beat: a parametric EQ for the beat alone.
 - **Loop**: drag with the right button over the part you want, or right-click its start and then its end. Play repeats it, Export writes only it. A right-click removes it.
 - **Cut, Delete, Undo, Redo**. Drag a take to move it, drag its edges to shorten it.
