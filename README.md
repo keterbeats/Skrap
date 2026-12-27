@@ -1,5 +1,9 @@
 # Skrap
 
+### [Download Skrap](https://github.com/keterbeats/Skrap/raw/HEAD/Skrap.zip)
+
+Unpack the ZIP where you like and start `Skrap.exe`. If it does not start, take [the 32-bit one](https://github.com/keterbeats/Skrap/raw/HEAD/Skrap32.zip). Windows may warn you, because the program has no paid signature: **More info**, then **Run anyway**.
+
 The smallest way from a beat to a finished mix. One file for Windows, 1.6 MB, nothing to install.
 
 1. Drop a beat into the window.
@@ -28,7 +32,7 @@ The voice is mixed by itself: noise, level, tone, sharp s sounds, compression an
 
 ## Patcher
 
-`Patcher.exe` makes plugins out of plugins: a chain of up to six, with your settings, behind one to four knobs, with a loudness meter (LUFS, LUFS over 3 s, dynamics).
+[Patcher](https://github.com/keterbeats/Patcher) makes plugins out of plugins: a chain of up to six, with your settings, behind one to four knobs, with a loudness meter (LUFS, LUFS over 3 s, dynamics).
 
 1. Drop a song into it, so that you hear what you do. Add plugins on the left, from top to bottom, and set them up in their own windows.
 2. Click **Make a plugin**. Give it a name and a colour.
