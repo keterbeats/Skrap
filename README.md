@@ -19,7 +19,7 @@ The voice is mixed by itself: noise, level, tone, sharp s sounds, compression an
 - **Master FX**: six slots. Compressor, Limiter, De-esser, Parametric EQ and LUFS Meter are always there. *Find VST3* looks for your plugins, only when you click it. Waves plugins appear one by one, like all the others. A star keeps a plugin on top of the list. Type to search. *Bypass Master FX* switches all of them off at once, for your ears and for the export.
 - **EQ** on the beat: a parametric EQ for the beat alone.
 - **Loop**: drag with the right button over the part you want, or right-click its start and then its end. Play repeats it, Export writes only it. A right-click removes it.
-- **Move (V), Cut (C), Select (S)**, left of the ruler: drag a take or its edges; click where to cut; drag a frame around several. **Backspace** deletes, **Ctrl+C** copies, **Ctrl+V** puts it at the playhead.
+- **Move (V), Cut (C), Select (S)**, left of the ruler: drag a take or its edges; click where to cut; drag a frame around several. **Backspace** deletes, **Ctrl+C** copies, **Ctrl+V** puts it where the mouse is.
 - Click **Lead** on a row to make it a Double or an Adlib, **M** mutes it, **S** plays only it.
 - The ruler on top moves the playhead. **Space** plays and stops, twice goes back to the last place, three times to the start. **Ctrl+Z** undoes.
 - Wheel: zoom. Wheel over the time line: sideways. Wheel over a slider: its value.
