@@ -19,7 +19,7 @@ The voice is mixed by itself: noise, level, tone, sharp s sounds, compression an
 - **Tune**: Off, Soft, Hard. The key is found in the beat, click it if it is wrong.
 - **Beat, Voice, Space**: how loud the two are and how much echo the voice gets.
 - **Listen**: how loud all of it is in your ears. Never changes the export.
-- **Voice FX**: what happens to the voice, for leads, doubles and adlibs: balance, compressor, de-esser, width, echo, reverb, cleaning. *Keep as default* makes it the start of every new song.
+- **Voice FX**: what happens to the voice, for leads, doubles and adlibs: balance, compressor, de-esser, width, echo, reverb, cleaning. *Keep as default* makes it the start of every new song. *Save as preset* keeps the whole voice under a name, one for every person or style; a click on the name brings it back. What is marked *(all)*, the auto balance, the compressor and the de-esser, is one setting for leads, doubles and adlibs. Presets lie in `Skrap.voices` next to the program, so they can be copied to another computer.
 - **Master FX**: six slots. Compressor, Limiter, De-esser, Parametric EQ and LUFS Meter are always there. *Find VST3* looks for your plugins, only when you click it. Waves plugins appear one by one, like all the others. Plugins in the folder `Plugins` next to Skrap are in the list by themselves (see Patcher). A star keeps a plugin on top of the list. Type to search. *Bypass Master FX* switches all of them off at once, for your ears and for the export.
 - **EQ** on the beat: a parametric EQ for the beat alone.
 - **Loop**: drag with the right button over the part you want, or right-click its start and then its end. Play repeats it, Export writes only it. A right-click removes it.
