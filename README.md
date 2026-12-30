@@ -32,12 +32,12 @@ The voice is mixed by itself: noise, level, tone, sharp s sounds, compression an
 
 ## Patcher
 
-[Patcher](https://github.com/keterbeats/Patcher) makes plugins out of plugins: a chain of up to six, with your settings, behind one to four knobs, with a loudness meter (LUFS, LUFS over 3 s, dynamics).
+[Patcher](https://github.com/keterbeats/Patcher) makes plugins out of plugins: a chain of up to six, with your settings, behind one to four knobs, with a meter under them: loudness (LUFS) or gain reduction.
 
 1. Drop a song into it, so that you hear what you do. Add plugins on the left, from top to bottom, and set them up in their own windows.
 2. Click **Make a plugin**. Give it a name and a colour.
 3. **Add a control to the knob**, then move a control in the window of a plugin: from where it should be at 0 % to where it should be at 100 %. As many controls as you like. **Add wet / dry** blends the whole chain. **Add a knob** makes another one, up to four.
-4. **Save as VST3** for any 64-bit program, or **Put into Skrap or Esmera**: the plugin goes into the folder `Plugins` next to that program and is in its list at once.
+4. **Save as VST3**. Saved into the folder `Plugins` next to Skrap, Esmera or Krumb, it is in their list at once.
 
 The effects of Skrap go into the new plugin completely. Plugins of other makers do not: the new one starts them, so they must be installed, with their licence, on every computer it is used on. Without them it lets the sound through and says what is missing. A right-click on the face opens their windows.
 
