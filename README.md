@@ -4,7 +4,7 @@
 
 Unpack the ZIP where you like and start `Skrap.exe`. If it does not start, take [the 32-bit one](https://github.com/keterbeats/Skrap/raw/HEAD/Skrap32.zip). Windows may warn you, because the program has no paid signature: **More info**, then **Run anyway**.
 
-The smallest way from a beat to a finished mix. One file for Windows, 1.6 MB, nothing to install.
+The smallest way from a beat to a finished mix. One file for Windows, 1.6 MB, nothing to install. The first start puts a shortcut on the desktop, once.
 
 1. Drop a beat into the window.
 2. **Record**, rap, **Stop**.
